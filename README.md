@@ -8,7 +8,9 @@ a runtime that simulates the rest of the console (video, sound, CD drive, System
 to be readable: it reproduces the CPU instruction by instruction, so the goal is that it behaves **exactly** like the
 original, and that is checked automatically.
 
-No ROM, disc image, BIOS or code generated from a game is distributed. A game project brings its own configuration
+No ROM, disc image, BIOS image or code generated from a game is distributed (the only BIOS data are the System
+Card's sound driver tables, `runtime/bios/psg_tables.inc`, which the synthetic BIOS needs for chip music to sound as
+on the console). A game project brings its own configuration
 and uses PCERecomp as a library and a set of tools. It is used by
 [YsRecomp](https://github.com/Fabiano-Gelain/YsRecomp), an enhanced PC version of a TurboGrafx-CD game.
 
